@@ -19,7 +19,7 @@ Reproducibility package for the paper **"Is Bit-Parallelism Enough on the JVM? R
 ## Test Environment (Original Run)
 
 * **CPU:** 12th Gen Intel(R) Core(TM) i5-12500H (2.50 GHz)
-* **RAM:** 16 Gb
+* **RAM:** 16 GB
 * **OS:** Windows 11
 * **JDK:** Amazon Corretto 18.0.2
 
