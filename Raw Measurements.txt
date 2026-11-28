@@ -1,0 +1,57 @@
+Benchmark                                                  (length)  Mode  Cnt      Score      Error   Units
+LevenshteinJmhBenchmark.classicDP                                 8  avgt    5    147,975 ±   10,573   ns/op
+LevenshteinJmhBenchmark.classicDP:gc.alloc.rate                   8  avgt    5    721,834 ±   51,143  MB/sec
+LevenshteinJmhBenchmark.classicDP:gc.alloc.rate.norm              8  avgt    5    112,000 ±    0,001    B/op
+LevenshteinJmhBenchmark.classicDP:gc.count                        8  avgt    5     25,000             counts
+LevenshteinJmhBenchmark.classicDP:gc.time                         8  avgt    5     13,000                 ms
+LevenshteinJmhBenchmark.classicDP                                16  avgt    5    566,942 ±   42,910   ns/op
+LevenshteinJmhBenchmark.classicDP:gc.alloc.rate                  16  avgt    5    296,043 ±   22,520  MB/sec
+LevenshteinJmhBenchmark.classicDP:gc.alloc.rate.norm             16  avgt    5    176,000 ±    0,001    B/op
+LevenshteinJmhBenchmark.classicDP:gc.count                       16  avgt    5     10,000             counts
+LevenshteinJmhBenchmark.classicDP:gc.time                        16  avgt    5     16,000                 ms
+LevenshteinJmhBenchmark.classicDP                                32  avgt    5   2377,118 ±  264,246   ns/op
+LevenshteinJmhBenchmark.classicDP:gc.alloc.rate                  32  avgt    5    122,001 ±   13,090  MB/sec
+LevenshteinJmhBenchmark.classicDP:gc.alloc.rate.norm             32  avgt    5    304,001 ±    0,001    B/op
+LevenshteinJmhBenchmark.classicDP:gc.count                       32  avgt    5      4,000             counts
+LevenshteinJmhBenchmark.classicDP:gc.time                        32  avgt    5      7,000                 ms
+LevenshteinJmhBenchmark.classicDP                                64  avgt    5   9634,885 ±  353,259   ns/op
+LevenshteinJmhBenchmark.classicDP:gc.alloc.rate                  64  avgt    5     55,419 ±    2,022  MB/sec
+LevenshteinJmhBenchmark.classicDP:gc.alloc.rate.norm             64  avgt    5    560,005 ±    0,001    B/op
+LevenshteinJmhBenchmark.classicDP:gc.count                       64  avgt    5      2,000             counts
+LevenshteinJmhBenchmark.classicDP:gc.time                        64  avgt    5      4,000                 ms
+LevenshteinJmhBenchmark.myersHeap                                 8  avgt    5    165,733 ±   18,971   ns/op
+LevenshteinJmhBenchmark.myersHeap:gc.alloc.rate                   8  avgt    5  11882,987 ± 1411,937  MB/sec
+LevenshteinJmhBenchmark.myersHeap:gc.alloc.rate.norm              8  avgt    5   2064,000 ±    0,001    B/op
+LevenshteinJmhBenchmark.myersHeap:gc.count                        8  avgt    5     96,000             counts
+LevenshteinJmhBenchmark.myersHeap:gc.time                         8  avgt    5     78,000                 ms
+LevenshteinJmhBenchmark.myersHeap                                16  avgt    5    188,058 ±   86,897   ns/op
+LevenshteinJmhBenchmark.myersHeap:gc.alloc.rate                  16  avgt    5  10569,092 ± 4208,432  MB/sec
+LevenshteinJmhBenchmark.myersHeap:gc.alloc.rate.norm             16  avgt    5   2064,000 ±    0,001    B/op
+LevenshteinJmhBenchmark.myersHeap:gc.count                       16  avgt    5     91,000             counts
+LevenshteinJmhBenchmark.myersHeap:gc.time                        16  avgt    5     74,000                 ms
+LevenshteinJmhBenchmark.myersHeap                                32  avgt    5    271,180 ±   23,532   ns/op
+LevenshteinJmhBenchmark.myersHeap:gc.alloc.rate                  32  avgt    5   7259,623 ±  617,290  MB/sec
+LevenshteinJmhBenchmark.myersHeap:gc.alloc.rate.norm             32  avgt    5   2064,000 ±    0,001    B/op
+LevenshteinJmhBenchmark.myersHeap:gc.count                       32  avgt    5     74,000             counts
+LevenshteinJmhBenchmark.myersHeap:gc.time                        32  avgt    5     58,000                 ms
+LevenshteinJmhBenchmark.myersHeap                                64  avgt    5    461,346 ±   17,321   ns/op
+LevenshteinJmhBenchmark.myersHeap:gc.alloc.rate                  64  avgt    5   4265,905 ±  159,661  MB/sec
+LevenshteinJmhBenchmark.myersHeap:gc.alloc.rate.norm             64  avgt    5   2064,000 ±    0,001    B/op
+LevenshteinJmhBenchmark.myersHeap:gc.count                       64  avgt    5     53,000             counts
+LevenshteinJmhBenchmark.myersHeap:gc.time                        64  avgt    5     37,000                 ms
+LevenshteinJmhBenchmark.myersZeroAlloc                            8  avgt    5     45,545 ±    1,467   ns/op
+LevenshteinJmhBenchmark.myersZeroAlloc:gc.alloc.rate              8  avgt    5      0,001 ±    0,001  MB/sec
+LevenshteinJmhBenchmark.myersZeroAlloc:gc.alloc.rate.norm         8  avgt    5     ≈ 10⁻⁵               B/op
+LevenshteinJmhBenchmark.myersZeroAlloc:gc.count                   8  avgt    5        ≈ 0             counts
+LevenshteinJmhBenchmark.myersZeroAlloc                           16  avgt    5    116,942 ±    7,910   ns/op
+LevenshteinJmhBenchmark.myersZeroAlloc:gc.alloc.rate             16  avgt    5      0,001 ±    0,001  MB/sec
+LevenshteinJmhBenchmark.myersZeroAlloc:gc.alloc.rate.norm        16  avgt    5     ≈ 10⁻⁴               B/op
+LevenshteinJmhBenchmark.myersZeroAlloc:gc.count                  16  avgt    5        ≈ 0             counts
+LevenshteinJmhBenchmark.myersZeroAlloc                           32  avgt    5    235,513 ±    4,029   ns/op
+LevenshteinJmhBenchmark.myersZeroAlloc:gc.alloc.rate             32  avgt    5      0,001 ±    0,001  MB/sec
+LevenshteinJmhBenchmark.myersZeroAlloc:gc.alloc.rate.norm        32  avgt    5     ≈ 10⁻⁴               B/op
+LevenshteinJmhBenchmark.myersZeroAlloc:gc.count                  32  avgt    5        ≈ 0             counts
+LevenshteinJmhBenchmark.myersZeroAlloc                           64  avgt    5    458,407 ±    3,659   ns/op
+LevenshteinJmhBenchmark.myersZeroAlloc:gc.alloc.rate             64  avgt    5      0,001 ±    0,001  MB/sec
+LevenshteinJmhBenchmark.myersZeroAlloc:gc.alloc.rate.norm        64  avgt    5     ≈ 10⁻⁴               B/op
+LevenshteinJmhBenchmark.myersZeroAlloc:gc.count                  64  avgt    5        ≈ 0             counts
