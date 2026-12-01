@@ -161,7 +161,7 @@ public class LevenshteinJmhBenchmark {
                 .warmupTime(TimeValue.seconds(1))
                 .measurementIterations(5)
                 .measurementTime(TimeValue.seconds(1))
-                .addProfiler(GCProfiler.class) // Считает точную аллокацию памяти (B/op)
+                .addProfiler(GCProfiler.class) 
                 .build();
 
         new Runner(opt).run();
