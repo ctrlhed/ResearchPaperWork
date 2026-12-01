@@ -23,7 +23,6 @@ public class LevenshteinJmhBenchmark {
     private String[] listB;
     private int idx;
 
-    // Переиспользуемый буфер (для Zero-Alloc)
     private final long[] sharedPeq = new long[256];
 
     @Setup(Level.Trial)
